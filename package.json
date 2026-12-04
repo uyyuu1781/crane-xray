@@ -1,0 +1,1 @@
+{"name":"crane-xray","private":true,"scripts":{"build":"echo ok","start":"node start.js"},"version":"1.0.0"}
